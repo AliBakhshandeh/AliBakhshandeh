@@ -266,38 +266,6 @@ ${wave(W, H, 255, c.sea[1])}${wave(W, H, 272, c.sea[2], "fast")}`,
   );
 }
 
-// Signal flags on a rope between two masts.
-function numbers(c) {
-  const H = 250;
-  const flags = [
-    ["7+", "years of front-end", "engineering"],
-    ["70%+", "better Lighthouse", "and Web Vitals"],
-    ["40%", "less page-load", "time"],
-    ["72K+", "participants in a", "World Cup game"],
-  ];
-  return svg(
-    W,
-    H,
-    flags.map((f) => f.join(" ")).join(", "),
-    gradient("sky", c.card),
-    `.flag{transform-box:fill-box;transform-origin:0 0;animation:fly 3.4s ease-in-out infinite alternate}
-.boat{animation:sail 38s linear infinite}
-@keyframes fly{from{transform:skewY(-1.6deg)}to{transform:skewY(1.8deg) scaleX(.975)}}
-@keyframes sail{from{transform:translateX(-80px)}to{transform:translateX(900px)}}`,
-    `<rect width="${W}" height="${H}" fill="url(#sky)"/>
-<path d="M0 34Q420 58 ${W} 34" fill="none" stroke="${c.ink}" stroke-width="3"/>
-${flags
-  .map(([n, a, b], i) => {
-    const x = 30 + i * 200;
-    return `<g class="flag" style="animation-delay:${-i * 0.9}s"><path d="M${x} 42h180l-14 64 14 64H${x}z" fill="${BOXES[i]}"/><text x="${x + 16}" y="98" font-size="46" font-weight="800" letter-spacing="-1.5" fill="${BOX_INK}">${n}</text><text x="${x + 17}" y="126" font-size="17" font-weight="500" fill="${BOX_INK}">${a}</text><text x="${x + 17}" y="148" font-size="17" font-weight="500" fill="${BOX_INK}">${b}</text></g>`;
-  })
-  .join("")}
-${wave(W, H, 208, c.sea[0], "slow")}
-<g class="boat"><path d="M30 178v34" stroke="${c.ink}" stroke-width="3"/><path d="M33 178l26 28H33zM27 184v22H10z" fill="#fff6ea"/><path d="M4 210h56l-10 16H14z" fill="#ef5b4c"/></g>
-${wave(W, H, 220, c.sea[1])}${wave(W, H, 234, c.sea[2], "fast")}`,
-  );
-}
-
 const SKILLS = {
   Interface: ["React", "Next.js", "TypeScript", "Tailwind", "MUI", "Storybook"],
   "State and data": ["Redux", "Zustand", "React Query", "WebSocket", "SignalR"],
@@ -480,7 +448,6 @@ for (const [name, c] of Object.entries(THEMES)) {
     hero: hero(c),
     ...Object.fromEntries(Object.entries(LINKS).map(([file, item], i) => [file, link(c, item, i)])),
     about: about(c),
-    numbers: numbers(c),
     pulsewharf: pulse(c, pulseNpm),
     logwharf: log(c, logNpm),
     skills: skills(c),

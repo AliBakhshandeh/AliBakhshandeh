@@ -9,8 +9,6 @@
   <a href="https://alibakhshandeh.github.io/logwharf/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logwharf-docs-dark.svg"><img src="assets/logwharf-docs-light.svg" width="24%" alt="logwharf docs"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" width="100%" alt="7+ years of front-end engineering, 70%+ better Lighthouse and Web Vitals, 40% less page-load time, 72K+ participants in a World Cup game."></picture>
-
 <p align="center">
   <a href="https://github.com/AliBakhshandeh/pulsewharf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pulsewharf-dark.svg"><img src="assets/pulsewharf-light.svg" width="49%" alt="pulsewharf: finds why your page is slow, and tells you how to fix it."></picture></a>
   <a href="https://github.com/AliBakhshandeh/logwharf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logwharf-dark.svg"><img src="assets/logwharf-light.svg" width="49%" alt="logwharf: one logger for server and browser. Secrets never reach the log."></picture></a>
