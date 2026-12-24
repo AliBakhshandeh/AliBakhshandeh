@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132" role="img" aria-label="LinkedIn">
+<defs><clipPath id="panel"><rect width="200" height="132" rx="18"/></clipPath></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:no-preference){
+.wave{animation:flow 7s linear infinite}.wave.slow{animation-duration:11s}.wave.fast{animation-duration:5s}
+.float{transform-origin:100px 40px;animation:float 3.6s -0.9s ease-in-out infinite alternate}@keyframes float{from{transform:translateY(-2px) rotate(-4deg)}to{transform:translateY(4px) rotate(4deg)}}
+}
+@keyframes flow{to{transform:translateX(-120px)}}
+</style>
+<g clip-path="url(#panel)">
+<rect width="200" height="132" fill="#ffc04d"/>
+<g class="float"><g transform="translate(76 14)"><rect x="4" y="4" width="40" height="40" rx="7" fill="#fff6ea"/><path d="M12 20h6v17h-6zM22 20h6v2.5q2-3 6-3 6 0 6 8V37h-6v-8.5q0-4-3-4t-3 4V37h-6z" fill="#10182f"/><circle cx="15" cy="14" r="3.5" fill="#10182f"/></g></g>
+<text x="100" y="92" font-size="21" font-weight="700" letter-spacing="-.3" fill="#10182f" text-anchor="middle">LinkedIn</text>
+<path class="wave slow" d="M-60 112q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V132H-60z" fill="#4fa9cd"/><path class="wave " d="M-60 121q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V132H-60z" fill="#3793ba"/>
+</g>
+</svg>

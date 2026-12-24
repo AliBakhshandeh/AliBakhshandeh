@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132" role="img" aria-label="Portfolio">
+<defs><clipPath id="panel"><rect width="200" height="132" rx="18"/></clipPath></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:no-preference){
+.wave{animation:flow 7s linear infinite}.wave.slow{animation-duration:11s}.wave.fast{animation-duration:5s}
+.float{transform-origin:100px 40px;animation:float 3.6s 0s ease-in-out infinite alternate}@keyframes float{from{transform:translateY(-2px) rotate(-4deg)}to{transform:translateY(4px) rotate(4deg)}}
+}
+@keyframes flow{to{transform:translateX(-120px)}}
+</style>
+<g clip-path="url(#panel)">
+<rect width="200" height="132" fill="#ff7a68"/>
+<g class="float"><g transform="translate(76 14)"><circle cx="24" cy="24" r="21" fill="#fff6ea" stroke="#10182f" stroke-width="3"/><path d="M33 15l-5 13-13 5 5-13z" fill="#ef5b4c"/><circle cx="24" cy="24" r="2.5" fill="#10182f"/></g></g>
+<text x="100" y="92" font-size="21" font-weight="700" letter-spacing="-.3" fill="#10182f" text-anchor="middle">Portfolio</text>
+<path class="wave slow" d="M-60 112q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V132H-60z" fill="#1c2a5c"/><path class="wave " d="M-60 121q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V132H-60z" fill="#131e47"/>
+</g>
+</svg>

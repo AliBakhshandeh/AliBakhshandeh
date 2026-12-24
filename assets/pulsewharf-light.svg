@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 316" width="412" height="316" role="img" aria-label="pulsewharf: finds why your page is slow, and tells you how to fix it.">
+<defs><clipPath id="panel"><rect width="412" height="316" rx="18"/></clipPath><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3edf9"/><stop offset="1" stop-color="#fdeedb"/></linearGradient></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:no-preference){
+.wave{animation:flow 7s linear infinite}.wave.slow{animation-duration:11s}.wave.fast{animation-duration:5s}
+.beat{stroke-dasharray:110 590;animation:beat 3.2s linear infinite}
+@keyframes beat{from{stroke-dashoffset:110}to{stroke-dashoffset:-590}}
+}
+@keyframes flow{to{transform:translateX(-120px)}}
+</style>
+<g clip-path="url(#panel)">
+<rect width="412" height="316" fill="url(#sky)"/>
+<path opacity=".28" d="M0 84h92l12-16 12 16h22l14 22 24-82 24 98 16-38h40l12-16 12 16h132" pathLength="700" fill="none" stroke="#d93f31" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="beat" d="M0 84h92l12-16 12 16h22l14 22 24-82 24 98 16-38h40l12-16 12 16h132" pathLength="700" fill="none" stroke="#d93f31" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="176" font-size="32" font-weight="800" letter-spacing="-.8" fill="#12284a">pulsewharf</text>
+<text x="24" y="205" font-size="18.5" fill="#12284a">Finds why your page is slow,</text><text x="24" y="229" font-size="18.5" fill="#12284a">and tells you how to fix it.</text>
+<text class="mono" x="24" y="259" font-size="15" fill="#12284a">v1.2.0 on npm</text>
+<path class="wave slow" d="M-60 288q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V316H-60z" fill="#4fa9cd"/><path class="wave " d="M-60 300q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V316H-60z" fill="#3793ba"/>
+</g>
+</svg>

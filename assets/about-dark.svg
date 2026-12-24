@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" role="img" aria-label="I have spent more than seven years building React and Next.js products, mostly in fintech and healthcare: trading and wallet flows, custom charts, real-time chat, design systems, and sign-in with Keycloak. I like clear architecture and pages that load fast. Outside work I build open-source tools for logging and web performance.">
+<defs><clipPath id="panel"><rect width="840" height="290" rx="18"/></clipPath><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141d47"/><stop offset="1" stop-color="#2f2c66"/></linearGradient></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:no-preference){
+.wave{animation:flow 7s linear infinite}.wave.slow{animation-duration:11s}.wave.fast{animation-duration:5s}
+.line{animation:line .6s ease-out backwards}
+.bottle{transform-origin:690px 236px;animation:bottle 4.5s ease-in-out infinite alternate}
+@keyframes line{from{opacity:0;transform:translateY(12px)}}
+@keyframes bottle{from{transform:translate(-14px,3px) rotate(-7deg)}to{transform:translate(12px,-5px) rotate(6deg)}}
+}
+@keyframes flow{to{transform:translateX(-120px)}}
+</style>
+<g clip-path="url(#panel)">
+<rect width="840" height="290" fill="url(#sky)"/>
+<text class="line" style="animation-delay:0.20s" x="38" y="56" font-size="22.5" fill="#f6f1e7">I have spent more than seven years building React and Next.js</text><text class="line" style="animation-delay:0.38s" x="38" y="90" font-size="22.5" fill="#f6f1e7">products, mostly in fintech and healthcare: trading and wallet flows,</text><text class="line" style="animation-delay:0.56s" x="38" y="124" font-size="22.5" fill="#f6f1e7">custom charts, real-time chat, design systems, and sign-in with</text><text class="line" style="animation-delay:0.74s" x="38" y="158" font-size="22.5" fill="#f6f1e7">Keycloak. I like clear architecture and pages that load fast. Outside</text><text class="line" style="animation-delay:0.92s" x="38" y="192" font-size="22.5" fill="#f6f1e7">work I build open-source tools for logging and web performance.</text>
+<path class="wave slow" d="M-60 238q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V290H-60z" fill="#27376f"/>
+<g class="bottle"><path d="M640 220h72q8 0 14 6l18 0v18h-18q-6 6-14 6h-72q-8 0-8-8v-14q0-8 8-8z" fill="#46cdb9" stroke="#f6f1e7" stroke-width="2.5"/><rect x="744" y="227" width="12" height="16" rx="2" fill="#a5673a"/><rect x="646" y="227" width="54" height="16" rx="3" fill="#fff6ea"/><path d="M653 232h38M653 238h26" stroke="#10182f" stroke-width="2"/></g>
+<path class="wave " d="M-60 255q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V290H-60z" fill="#1c2a5c"/><path class="wave fast" d="M-60 272q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V290H-60z" fill="#131e47"/>
+</g>
+</svg>

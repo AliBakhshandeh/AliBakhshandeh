@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132" role="img" aria-label="logwharf docs">
+<defs><clipPath id="panel"><rect width="200" height="132" rx="18"/></clipPath></defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+@media (prefers-reduced-motion:no-preference){
+.wave{animation:flow 7s linear infinite}.wave.slow{animation-duration:11s}.wave.fast{animation-duration:5s}
+.float{transform-origin:100px 40px;animation:float 3.6s -2.7s ease-in-out infinite alternate}@keyframes float{from{transform:translateY(-2px) rotate(-4deg)}to{transform:translateY(4px) rotate(4deg)}}
+}
+@keyframes flow{to{transform:translateX(-120px)}}
+</style>
+<g clip-path="url(#panel)">
+<rect width="200" height="132" fill="#7db4ff"/>
+<g class="float"><g transform="translate(76 14)"><path d="M4 8q10-5 20 1 10-6 20-1v32q-10-5-20 1-10-6-20-1z" fill="#fff6ea"/><path d="M24 9v32" stroke="#10182f" stroke-width="2"/><path d="M9 17h9M9 24h10M9 31h7M30 17h9M30 24h7M30 31h9" stroke="#1f5fc4" stroke-width="3" stroke-linecap="round"/></g></g>
+<text x="100" y="92" font-size="21" font-weight="700" letter-spacing="-.3" fill="#10182f" text-anchor="middle">logwharf docs</text>
+<path class="wave slow" d="M-60 112q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V132H-60z" fill="#4fa9cd"/><path class="wave " d="M-60 121q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V132H-60z" fill="#3793ba"/>
+</g>
+</svg>
