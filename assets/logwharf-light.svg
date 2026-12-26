@@ -18,7 +18,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helveti
 <g class="l" style="animation-delay:1.2s"><text class="mono" x="40" y="115" fill="#46cdb9">sent</text><text class="mono" x="102" y="115" fill="#e8edf7">to Grafana Loki</text></g></g>
 <text x="24" y="176" font-size="32" font-weight="800" letter-spacing="-.8" fill="#12284a">logwharf</text>
 <text x="24" y="205" font-size="18.5" fill="#12284a">One logger for server and browser.</text><text x="24" y="229" font-size="18.5" fill="#12284a">Secrets never reach the log.</text>
-<text class="mono" x="24" y="259" font-size="15" fill="#12284a">v0.4.2, 1,322 downloads last month</text>
+<text class="mono" x="24" y="259" font-size="15" fill="#12284a">v0.4.2, 1,355 downloads last month</text>
 <path class="wave slow" d="M-60 288q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V316H-60z" fill="#4fa9cd"/><path class="wave " d="M-60 300q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0q30 -9 60 0t60 0V316H-60z" fill="#3793ba"/>
 </g>
 </svg>
